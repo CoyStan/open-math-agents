@@ -1,0 +1,9 @@
+import OMAReductions.R_oeis_a351927_R1
+
+/-!
+The base-3 digits of `2 ^ n` are computed for each `n` from `16` to `55`.
+-/
+
+theorem OMA.solution : OMA.R_oeis_a351927_R1.H1 := by
+  intro n h1 h2
+  interval_cases n <;> decide +kernel
